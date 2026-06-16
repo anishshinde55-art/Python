@@ -1,0 +1,6 @@
+a=int(input("Enter the number:"))
+b=int(input("Enter the number:"))
+c=int(input("Enter the number:"))
+d=int(input("Enter the number:"))
+greatest=max(a,b,c,d)
+print("The greatest number is",greatest)

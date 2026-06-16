@@ -1,0 +1,1 @@
+print(f"You have guessed the number {n} correctly in {guesses} attempted")            

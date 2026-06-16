@@ -1,0 +1,6 @@
+post="It  harry was not the ancient architecture but the much longer natural history preserved in the rock formations outside the city walls that brought Walter Alvarez, a young American geologist, to Gubbio. Just outside the town lay a geologist’s dream—one of the most extensive, continuous limestone rock sequences anywhere on the planet (See Father and Son). The “Scaglia rossa” is the local name for the attractive pink outcrops found along the mountainsides and gorges of the area (“Scaglia” means scale or flake and refers to how the rock is easily chipped into the square blocks used for buildings, such as the Roman theater. “Rossa” refers to the pink color). The massive formation is composed of many layers that span about 400 meters in total. Once an ancient seabed, the rocks represent some 50 million years of Earths history"
+if("Harry".lower() in post.lower()):
+    print("Harry is present in the post")
+else:
+    print("Harry is absent in the post")    
+    #Function argument means the value you pass into a function when calling it.

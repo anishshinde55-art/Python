@@ -1,0 +1,65 @@
+Python Print vs Return MCQs
+
+Q1:
+def test():
+    print("Hello")
+
+x = test()
+print(x)
+
+Answer:
+Hello
+None
+
+Q2:
+def test():
+    return "Hello"
+
+x = test()
+print(x)
+
+Answer:
+Hello
+
+Q3:
+def test():
+    print("Hello")
+    return "Bye"
+
+x = test()
+print(x)
+
+Answer:
+Hello
+Bye
+
+Q4:
+def test():
+    return "Hello"
+    print("Bye")
+
+x = test()
+print(x)
+
+Answer:
+Hello
+
+Q5:
+def test():
+    print("Hello")
+
+print(test())
+
+Answer:
+Hello
+None
+
+Q6:
+def add(a,b):
+    print(a+b)
+
+result = add(2,3) + 5
+print(result)
+
+Answer:
+Error (None + 5 not possible)

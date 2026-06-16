@@ -1,0 +1,5 @@
+a=int(input("Enter the number 1:"))
+b=int(input("Enter the number 2:"))
+print("num a ",a)
+print("num b",b)
+print((a+b)/2)
